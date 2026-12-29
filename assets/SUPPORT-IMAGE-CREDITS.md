@@ -1,0 +1,6 @@
+# Nguồn ảnh bài bổ trợ
+
+- support-RDL.jpg — “Fitness is more than a daily obligation; it's a legacy (8966986)”, U.S. Air Force photo by Airman 1st Class Synsere Howard, U.S. federal government public domain. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fitness_is_more_than_a_daily_obligation;_it's_a_legacy_(8966986).jpg). The app uses a Commons-generated 1280 px thumbnail.
+- support-side-plank.jpg — “Girl exercising side plank”, Tyler Read / PTPioneer, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Girl_exercising_side_plank.jpg). The app uses a Commons-generated 1280 px thumbnail.
+- support-bird-dog.jpg — “Girl doing bird dog yoga pose”, PTPioneer, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Girl_doing_bird_dog_yoga_pose.jpg). The app uses a Commons-generated 1280 px thumbnail.
+- support-mobility.jpg — “Rehabilitation Exercises for an ankle sprain”, Jackhammer21, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rehabilitation_Exercises_for_an_ankle_sprain.jpg). Used unmodified.

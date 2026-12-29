@@ -1,5 +1,5 @@
 {
-  "ver": "1.2.150",
+  "ver": "1.2.151",
   "date": "2026-12-29",
   "owner": {
     "name": "Hà Việt Hùng",
@@ -7,6 +7,7 @@
     "email": "haviethung1088@gmail.com"
   },
   "notes": [
+    "Bản 1.2.151: Chỉ nhắc buổi tập khi lịch có hoạt động; lời chào 08:00 vẫn gửi hằng ngày.",
     "Bản 1.2.150: Ghi nhận medal khi cự ly GPS lệch nhẹ so với cự ly chuẩn.",
     "Bản 1.2.149: Sửa nhận diện kết quả giải để medal sáng đúng với kế hoạch đã hoàn thành.",
     "Bản 1.2.148: Mỗi chuỗi hai tuần tập đạt mục tiêu chỉ mở được một chủ đề giới hạn.",

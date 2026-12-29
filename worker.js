@@ -91,10 +91,10 @@ async function weatherBrief(env, loc, dateKey) {
 }
 async function build(kind, today, tomorrow, weather) {
   const d = kind === "eve" ? tomorrow : today;
-  if (kind !== "hello" && !d) return null;
+  if (kind !== "hello" && (!d || !d.t)) return null;
   if (kind === "eve") return { title: d.race ? "Ngày mai thi đấu 🏁" : "Nhắc buổi tập ngày mai 🏃", body: label(d) + " · Chuẩn bị trang phục, giày và nghỉ ngơi tốt nhé!", tag: "eve-" + ymd(tomorrow._date), url: "./" };
   if (kind === "today") return { title: d.race ? "Hôm nay thi đấu 🏁" : "Hôm nay có buổi tập 🏃", body: label(d), tag: "today-" + ymd(today._date), url: "./" };
-  let body = today ? (today.race ? "Hôm nay là ngày thi đấu. Chúc anh bứt phá và tận hưởng đường chạy!" : "Hôm nay có lịch " + (label(today) || "tập luyện") + ". Chúc anh khởi đầu ngày mới đầy năng lượng!") : "Chúc anh một ngày mới nhiều năng lượng và luôn vui với mỗi bước chạy!";
+  let body = today && today.t ? (today.race ? "Hôm nay là ngày thi đấu. Chúc anh bứt phá và tận hưởng đường chạy!" : "Hôm nay có lịch " + label(today) + ". Chúc anh khởi đầu ngày mới đầy năng lượng!") : "Chúc anh một ngày mới nhiều năng lượng và luôn vui với mỗi bước chạy!";
   if (weather) body += " Thời tiết: " + weather + ".";
   return { title: "Chào ngày mới ☀️", body, tag: "hello-" + ymd(today._date), url: "./" };
 }

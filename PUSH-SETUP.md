@@ -12,8 +12,8 @@
 
 ## Lịch gửi
 
-- 20:00: nhắc buổi tập hoặc cuộc đua ngày mai nếu lịch có hoạt động.
-- 00:00: nhắc buổi tập hoặc thi đấu nếu lịch hôm nay có hoạt động.
+- 20:00: nhắc buổi tập hoặc cuộc đua ngày mai nếu lịch có hoạt động; không gửi nếu không có lịch.
+- 00:00: nhắc buổi tập hoặc thi đấu nếu lịch hôm nay có hoạt động; không gửi nếu không có lịch.
 - 08:00: lời chào hằng ngày, kể cả ngày nghỉ; có thêm tóm tắt trời, nhiệt độ, khả năng mưa và gió nếu người dùng đã đồng ý chia sẻ vị trí.
 
 App tự đồng bộ lịch khi mở và sau khi lịch tập được lưu. Khi mạng trở lại, app cũng tự làm mới thời tiết; nếu lần tải thất bại, app thử lại một lần và giữ dữ liệu cũ kèm trạng thái phù hợp. Lấy thời tiết sẽ thử qua Worker làm cầu nối trước, tọa độ làm tròn không được ghi vào KV từ luồng dự báo này; nếu Worker không khả dụng, app dùng Open-Meteo trực tiếp. Thiết bị cần có kết nối mạng để đăng ký/cập nhật; trình duyệt phải hỗ trợ Web Push. Trên iPhone cần iOS 16.4 trở lên và mở app đã thêm vào Màn hình chính.
