@@ -1,5 +1,5 @@
 {
-  "ver": "1.2.151",
+  "ver": "1.2.152",
   "date": "2026-12-29",
   "owner": {
     "name": "Hà Việt Hùng",
@@ -7,6 +7,7 @@
     "email": "haviethung1088@gmail.com"
   },
   "notes": [
+    "Bản 1.2.152: Thêm ảnh kỷ niệm cho từng Certificate; ảnh nén được giữ trong file sao lưu.",
     "Bản 1.2.151: Chỉ nhắc buổi tập khi lịch có hoạt động; lời chào 08:00 vẫn gửi hằng ngày.",
     "Bản 1.2.150: Ghi nhận medal khi cự ly GPS lệch nhẹ so với cự ly chuẩn.",
     "Bản 1.2.149: Sửa nhận diện kết quả giải để medal sáng đúng với kế hoạch đã hoàn thành.",
